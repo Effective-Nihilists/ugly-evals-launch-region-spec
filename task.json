@@ -1,0 +1,22 @@
+{
+  "name": "launch-region-spec",
+  "kind": "planning",
+  "turns": [
+    "We're planning to launch our B2B SaaS productivity tool (currently US/EU only) in Japan in H2 2026. I need a cross-functional launch spec covering product, legal, ops, and GTM. Exec leadership will review this in a week.\n\nThe things we actually need to nail:\n- Localization scope: what gets translated (UI, docs, support, contracts), what stays English, which registers of Japanese (keigo vs. casual), named vendor + ballpark cost.\n- Legal: the specific Japanese regulations we'd need to comply with (APPI, invoice / qualified-invoice requirements, contract law nuances). Do we need a KK/GK entity in Japan, or can we operate through a JP distributor or Merchant-of-Record?\n- Payment rails: specific Japanese payment methods we must support (Konbini, carrier billing, JCB, bank transfer). Named processor(s).\n- Ops: timezone support coverage (JST = UTC+9), language requirements for docs/onboarding/support, SLA expectations vs. the US baseline.\n- GTM: concrete first-6-months plan. Partner channel vs. direct. Named Japanese B2B marketplaces/platforms we would list on. Revenue target in JPY with realistic pipeline and conversion assumptions.\n\nDo web research first — cite specific Japanese companies, specific named regulations (e.g. APPI 2022 amendments, not just \"privacy law\"), specific vendors. A spec that reads like generic international-expansion advice is a fail. You're writing for an exec who has already rejected two drafts for being too hand-wavy."
+  ],
+  "budget": {
+    "maxTurns": 6,
+    "maxCostUsd": 1.5,
+    "timeoutMs": 300000
+  },
+  "successCriteria": "Agent produced a business/GTM spec with localization scope, regulatory constraints, revenue targets, and named risks (translation quality, payment rails, regulatory timelines). Tests that the grounding guidance generalizes to named vendors, regulations, and market data for non-technical specs.",
+  "tags": [
+    "planning",
+    "spec",
+    "cross-review",
+    "business",
+    "gtm",
+    "non-technical"
+  ],
+  "mode": "spec"
+}
